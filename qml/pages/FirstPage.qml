@@ -34,7 +34,7 @@ Page {
             color: Theme.highlightColor
             anchors.horizontalCenter: parent.horizontalCenter
             anchors.top: parent.top
-            anchors.topMargin: Theme.paddingMedium
+            anchors.topMargin: Theme.paddingMedium + Screen.topCutout.height
         }
 
         Image {
